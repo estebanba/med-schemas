@@ -15,5 +15,8 @@ export * from './historia-clinica.schemas.js';
 export * from './scheduled-exam.schemas.js';
 export * from './invitation.schemas.js';
 
+// Text field length limits
+export * from './field-limits.schemas.js';
+
 // Re-export zod for convenience
 export { z } from 'zod';
